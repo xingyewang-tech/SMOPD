@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# experiment runtime artifacts
+wandb/
+outputs/
+*.log
+
+# smopd runtime artifacts (checkpoints/merges live outside the repo)
+smopd/models/
+smopd/merged_models/
+smopd/results/
+smopd/checkpoints/
+smopd/logs/
+smopd/outputs/
+smopd/eval_results/
+smopd/_toolrl_tmp/
+smopd/*.out
+smopd/*.err
+smopd/**/*.safetensors
+smopd/**/*.bin
+smopd/**/*.pt
+smopd/**/*.pth
+smopd/**/*.ckpt
+
+# OS
+.DS_Store

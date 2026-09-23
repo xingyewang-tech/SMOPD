@@ -1,0 +1,9 @@
+# runtime artifacts (checkpoints/merges live outside the repo, eval json synced elsewhere)
+logs/
+outputs/
+results/
+models/
+merged_models/
+eval_results/
+wandb/
+__pycache__/

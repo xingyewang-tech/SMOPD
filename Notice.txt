@@ -1,0 +1,14 @@
+Copyright 2023-2024 Bytedance Ltd. and/or its affiliates
+
+===============================================================================
+
+SMOPD: Multi-Reward Reinforcement Learning via Specialize-and-Merge
+Online Policy Distillation
+
+Copyright 2026 The SMOPD Authors. All rights reserved.
+
+This distribution is built on verl (https://github.com/volcengine/verl)
+and includes modifications to the verl framework as well as original
+code under the smopd/ directory (training, distillation and evaluation
+scripts for the SMOPD paper). All modifications and original additions
+are licensed under the Apache License, Version 2.0; see LICENSE.
